@@ -1,57 +1,49 @@
-# CHAOS — First-Person Shooter
+# CHAOS
 
-> **High-speed moving-train FPS combat with physics-driven destruction, throwable environments, and a custom cyberpunk UI.**
+### Fight on speeding trains. Pick up anything. Blow up everything.
 
-![Platform](https://img.shields.io/badge/Platform-Windows%2064--bit-0078D6?style=for-the-badge&logo=windows)
-![Engine](https://img.shields.io/badge/Engine-Unity%206-000000?style=for-the-badge&logo=unity)
-![3D](https://img.shields.io/badge/3D%20Assets-Blender-F5792A?style=for-the-badge&logo=blender)
+**CHAOS** is a fast, over-the-top first-person shooter where the entire world is your weapon. Leap between four speeding trains tearing through a mountain valley, trade gunfire with enemies on the move, and when bullets aren't enough—**grab a crate, rip up a tree, or lift an entire train into the air and hurl it at your enemies.**
 
 ---
 
-## Download & Play (Windows)
+## How to Play (Windows)
 
-1. Download **[CHAOS_Windows.zip](./CHAOS_Windows.zip)** from this repository.
-2. Extract the entire ZIP folder.
-3. Double-click **`CHAOS.exe`** to launch straight into the **CHAOS Main Menu**, then click **PLAY**.
+1. Download **[CHAOS_Windows.zip](./CHAOS_Windows.zip)** (or grab it from the **Releases** tab on the right).
+2. Right-click the ZIP file and click **Extract All**.
+3. Open the extracted folder and double-click **`CHAOS.exe`**.
+4. Hit **PLAY** and jump straight into the action!
 
 ---
 
-## Key Features
+## What Makes CHAOS Fun
 
-- **4-Train Moving Arena (`TrainMap`)**: Fight across and inside four high-speed moving trains (passenger, freight, cargo, and armored) rolling through an infinite mountain and sakura-lined valley.
-- **Throwable & Explosive World Physics**:
-  - Pick up **wooden crates**, **sakura trees**, or even an **entire moving train** and hurl them at enemies.
-  - Three destruction tiers (Small / Medium / Huge) with multi-layer fireball & shockwave animations, camera shake, procedural explosion audio, and realistic shattering debris physics.
-  - Automatic train respawning keeps fresh trains rolling into battle whenever you throw one.
-- **Tactical AKM Gunplay & Viewmodel**:
-  - Full-auto / semi-auto fire modes, rigged magazine reload & bolt-rack animations, locational headshot multipliers, recoil/sway/bob, and dynamic crosshair feedback.
-- **Custom Blender Operative & Third-Person Spectate**:
-  - Original crimson **"CHAOS" Void Cloak Operative** modeled and textured in Blender, complete with synchronized full-body shadows and a toggleable third-person spectate camera.
-- **CHAOS Main Menu UI**:
-  - Custom cyberpunk interface with chromatic-aberration horizontal slice glitch animation on the **CHAOS** logo, drifting ember particles, mouse parallax, and animated hover cards.
+- **Battle on 4 Speeding Trains**: Sprint across rooftops, fight inside train cars, and leap from train to train while racing through a scenic valley.
+- **Throw Literally Everything**:
+  - **Crates** — Quick toss, punchy explosion.
+  - **Trees** — Rip them out of the ground for a massive blast.
+  - **Whole Trains** — Yes, you can pick up an entire moving train and slam it into your enemies for a screen-shaking mega-explosion (and a fresh train rolls right back in so the chaos never stops).
+- **Explosive Destruction**: Every thrown object detonates on impact with fireballs, shockwaves, and flying debris.
+- **Crisp Gunplay**: Switch between full-auto and semi-auto fire, land headshots, and enjoy smooth reloads and weapon animations.
+- **Third-Person View Anytime**: Press **`V`** whenever you want to see your cloaked operative in action from third-person.
 
 ---
 
 ## Controls
 
-| Key / Input | Action |
+| Key | What It Does |
 | :--- | :--- |
 | **`W A S D`** | Move |
 | **`Shift`** | Sprint |
 | **`Space`** | Jump |
-| **`Left Click`** | Fire Weapon |
+| **`Left Click`** | Shoot |
 | **`R`** | Reload |
-| **`B`** | Toggle Fire Mode (Auto / Semi) |
-| **`F`** | Inspect Weapon |
-| **`E`** | Pick Up Box / Tree / Whole Train (holsters gun) |
-| **`G`** | Throw Held Object (explodes & shatters on impact) |
-| **`V`** | Toggle Third-Person Spectate Camera |
-| **`P` / `Esc`** | Pause Menu |
+| **`B`** | Switch Auto / Single Shot |
+| **`F`** | Inspect Gun |
+| **`E`** | Pick Up Crate, Tree, or Whole Train |
+| **`G`** | Throw & Explode! |
+| **`V`** | Switch First-Person / Third-Person View |
+| **`P` or `Esc`** | Pause |
 
 ---
 
-## Built With
-
-- **Unity 6** (Universal Render Pipeline, New Input System, TextMeshPro)
-- **Blender** (Custom train cars, sakura trees, mountain terrain, and Void Cloak Operative character)
-- **C#** (Modular weapon, AI, moving-train physics, throwable destruction, and UI systems)
+*Jump in, grab a train, and cause some **CHAOS**.*
