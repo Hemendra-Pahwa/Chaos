@@ -2,7 +2,7 @@
 
 ### Fight on speeding trains. Pick up anything. Blow up everything.
 
-**CHAOS** is a fast, over-the-top first-person shooter where the entire world is your weapon. Leap between four speeding trains tearing through a mountain valley, trade gunfire with enemies on the move, and when bullets aren't enough, **grab a crate, rip up a tree, or lift an entire train into the air and hurl it at your enemies.**
+**CHAOS** is a fast, first-person shooter where the entire world is your weapon. Leap between four speeding trains tearing through a mountain valley, trade gunfire with enemies on the move, and when bullets aren't enough, **grab a crate, rip up a tree, or lift an entire train into the air and hurl it at your enemies.**
 
 ---
 
