@@ -8,7 +8,7 @@
 
 ## How to Play (Windows)
 
-1. Download **[CHAOS_Windows.zip](./CHAOS_Windows.zip)** (or grab it from the **Releases** tab on the right).
+1. Go to the **[Releases](https://github.com/Hemendra-Pahwa/Chaos/releases/latest)** page and download **`CHAOS_Windows.zip`**.
 2. Right-click the ZIP file and click **Extract All**.
 3. Open the extracted folder and double-click **`CHAOS.exe`**.
 4. Hit **PLAY** and jump straight into the action!
